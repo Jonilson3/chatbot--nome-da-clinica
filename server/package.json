@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.19.2"},"description":"Backend do chatbot Sofia (Clínica Vida Plena): proxy seguro para a API da Anthropic. A chave fica só no servidor.","engines":{"node":">=18"},"main":"server.js","name":"clinica-vida-plena-chatbot-server","private":true,"scripts":{"dev":"node server.js","start":"node server.js"},"type":"commonjs","version":"1.0.0"}
